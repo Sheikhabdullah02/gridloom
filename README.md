@@ -2,6 +2,8 @@
 
 Finds the voltage at every point of a power network, and shows what it takes to fix the weak spots. It is a Newton-Raphson load flow solver in about 100 lines of Python, checked against MATLAB's MATPOWER on two networks.
 
+![Voltage at every bus, before and after adding a capacitor at bus 16](voltages.png)
+
 ## What it found
 
 | | 16-bus network | 5-bus network |
@@ -19,6 +21,8 @@ A healthy voltage lies between 95% and 105%. In the larger network, the generato
 pip install -r requirements.txt
 python gridloom.py
 ```
+
+To redraw the chart, run `python plot.py`.
 
 To study your own network, copy a folder in `networks/` and edit its two CSV files. Bus types are 1 for the reference bus, 2 for a generator and 3 for a load.
 
