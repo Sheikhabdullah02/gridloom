@@ -1,4 +1,4 @@
-# Gridloom
+# Gridloom: a Newton-Raphson load flow solver in Python
 
 Finds the voltage at every point of a power network, and shows what it takes to fix the weak spots. It is a Newton-Raphson load flow solver in about 100 lines of Python, checked against MATLAB's MATPOWER on two networks.
 
